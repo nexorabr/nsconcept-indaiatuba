@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NS Concept Hair | Salão em Indaiatuba</title>
+<meta name="description" content="NS Concept Hair, salão de beleza em Indaiatuba. Veja o espaço e marque seu horário pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@500;700;900&family=Geologica:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#14161a;--concreto:#e8e6e1;--gesso:#f7f6f3;--cobalto:#1a35c4;--ceu:#a9bbff;--tijolo:#9a5a35;--folha:#2f5d3a}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:300 17px/1.6 Geologica,system-ui,sans-serif;color:var(--ink);background:var(--gesso);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h2{margin-bottom:22px}h1,h2,h3{font-family:'Darker Grotesque',sans-serif;font-weight:900;line-height:.92;letter-spacing:-.01em}
+h1{font-size:clamp(3.4rem,15vw,7.5rem)}h2{font-size:clamp(2.8rem,11vw,5.5rem)}h3{font-size:2rem}
+.w{padding:72px 22px}
+.rot{font:600 .78rem/1.2 Geologica;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:600 1rem Geologica;text-decoration:none;border:2px solid currentColor;color:inherit}
+.btn.cheio{background:#fff;color:var(--cobalto);border-color:#fff}
+.btn.ink{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* topo */
+.topo{background:var(--cobalto);color:#fff;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{order:-1;aspect-ratio:4/5;max-height:80vh;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.topo .tx{padding:38px 22px 56px}
+.topo p{max-width:30em;margin:22px 0 30px;color:#fff;font-weight:400}
+.topo .rot{color:var(--ceu)}
+.bts{display:flex;gap:12px;flex-wrap:wrap}
+/* faixa */
+.faixa{background:var(--concreto);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid var(--ink)}
+.faixa div{padding:26px 12px;text-align:center;border-right:2px solid var(--ink)}.faixa div:last-child{border:0}
+.faixa b{display:block;font:900 clamp(2.2rem,9vw,4rem)/1 'Darker Grotesque'}
+.faixa span{font-size:.8rem;display:block;line-height:1.3}
+/* estante (serviços) */
+.estante{background:var(--ink);color:#fff}
+.estante .rot{color:var(--ceu)}
+.estante h2{max-width:9em}
+.estante .intro{max-width:30em;margin:18px 0 40px;color:#e9e9e9}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:#fff;border:2px solid #fff}
+.cel{background:var(--ink);display:flex;flex-direction:column;min-width:0}
+.cel .pic{aspect-ratio:1/1;background:#222}.cel img{width:100%;height:100%;object-fit:cover}
+.cel .t{padding:16px 14px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cel h3{font-size:1.7rem;line-height:.95}.cel p{font-size:.88rem;color:#dcdcdc;line-height:1.45;flex:1}
+.cel a{color:var(--ceu);font-weight:600;font-size:.9rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid var(--ceu);align-self:flex-start}
+/* salão */
+.salao{background:var(--gesso)}
+.salao .rot{color:var(--cobalto)}
+.duo{display:grid;gap:14px;margin-top:34px;grid-template-columns:minmax(0,1fr)}
+.duo .pic{aspect-ratio:4/5}.duo img{width:100%;height:100%;object-fit:cover}
+.duo figcaption{font-size:.85rem;margin-top:8px;color:#3a3d42}
+.salao p.l{max-width:34em;margin-top:22px;font-size:1.1rem}
+/* frase */
+.frase{background:var(--folha);color:#fff;text-align:left}
+.frase p{font:900 clamp(2.4rem,9vw,5rem)/.98 'Darker Grotesque';max-width:14em}
+/* galeria */
+.gal{background:var(--concreto)}.gal .rot{color:var(--cobalto)}
+.mos{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:30px}
+.mos .pic{aspect-ratio:3/4}.mos .g{grid-column:1/-1}.mos .g .pic{aspect-ratio:4/3}
+.mos img{width:100%;height:100%;object-fit:cover}
+/* depoimentos */
+.dep{background:var(--gesso)}.dep .rot{color:var(--cobalto)}
+.dep blockquote{border-top:2px solid var(--ink);padding:24px 0;max-width:40em}
+.dep blockquote p{font-size:1.05rem}.dep cite{display:block;margin-top:14px;font:600 .9rem Geologica;font-style:normal}
+/* pedido */
+.ped{background:var(--cobalto);color:#fff}.ped .rot{color:var(--ceu)}
+form{margin-top:30px;max-width:40em}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+legend{font:700 1.4rem 'Darker Grotesque';margin-bottom:12px}
+fieldset label{display:flex;align-items:center;padding:8px 14px;border:2px solid #fff;font-weight:400;line-height:1.25}
+fieldset label:has(input[type=checkbox]:checked){background:#fff;color:var(--cobalto);font-weight:600}
+label:has(:focus-visible){outline:3px solid var(--ceu);outline-offset:3px}
+form>label{display:block;margin:24px 0 8px}
+input[type=text]{padding:0 14px;border:2px solid #fff;background:#fff;color:var(--ink);font-family:inherit}
+[data-msg]{margin:22px 0;padding:16px;border:2px dashed var(--ceu);color:#fff;font-size:.95rem}
+/* dúvidas */
+.duv{background:var(--gesso)}.duv .rot{color:var(--cobalto)}
+details{border-top:2px solid var(--ink);max-width:44em}details:last-of-type{border-bottom:2px solid var(--ink)}
+summary{font:700 1.5rem/1.1 'Darker Grotesque';padding:12px 0}
+details p{padding:0 0 20px;max-width:36em}
+/* horário */
+.hor{background:var(--ink);color:#fff}.hor .rot{color:var(--ceu)}
+.hor dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:26px 0;max-width:24em}
+.hor dt{font-weight:600}.hor dd{margin:0}
+.hor address{font-style:normal;max-width:24em}
+.hor .btn{margin-top:26px;color:#fff}
+footer{background:var(--ink);color:#e3e3e3;padding:0 22px 110px;font-size:.85rem;border-top:1px solid #444;padding-top:22px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);background:#fff;color:var(--cobalto);border-color:var(--cobalto)}
+.fixo.v{transform:none}
+@media(min-width:900px){
+ .w{padding:110px 6vw}
+ .topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;min-height:min(100vh,900px)}
+ .topo .foto{order:2;aspect-ratio:auto;max-height:none;height:100%}
+ .topo .tx{padding:8vh 6vw;align-self:center}
+ .grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .duo{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end}
+ .mos{grid-template-columns:repeat(4,minmax(0,1fr))}.mos .g{grid-column:span 2}
+ fieldset{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+
+<header class="topo">
+ <div class="foto"><img src="img/fachada.jpg" alt="Fachada do NS Concept Hair ao anoitecer, com o letreiro iluminado" width="1200" height="1600" fetchpriority="high"></div>
+ <div class="tx">
+  <span class="rot" data-abre="0">Salão em Indaiatuba</span>
+  <h1 data-abre="1">NS Concept Hair</h1>
+  <p data-abre="2">Um salão amplo, claro e cheio de plantas. Veja o espaço, escolha o que quer fazer e marque seu horário direto no WhatsApp.</p>
+  <div class="bts" data-cta-topo data-abre="3">
+   <a data-btn data-botao-topo class="btn cheio" href="#horario">Marcar meu horário</a>
+   <a data-btn class="btn" href="#servicos">Ver serviços</a>
+  </div>
+ </div>
+</header>
+
+<div class="faixa"><div><b>4,9</b><span>nota no Google</span></div><div><b>196</b><span>avaliações no Google</span></div><div><b>5</b><span>dias por semana, de terça a sábado</span></div></div>
+
+<section class="w estante" id="servicos">
+ <span class="rot">Serviços</span>
+ <h2 data-entra="sobe">O que você pode marcar</h2>
+ <p class="intro">Escolha um e já mande a mensagem pronta. Valores e tempo, a equipe passa no WhatsApp.</p>
+ <div class="grade">
+  <div class="cel" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Cadeiras e bancadas de madeira no salão" loading="lazy" width="900" height="700"></div><div class="t"><h3>Corte</h3><p>Corte feito com técnica e atenção aos detalhes, como contam as clientes nas avaliações.</p><a data-btn href="#" data-i="Corte">Marcar corte</a></div></div>
+  <div class="cel" data-entra="foto"><div class="pic"><img src="img/cabelo1.jpg" alt="Cabelo castanho longo e ondulado com luzes" loading="lazy" width="900" height="650"></div><div class="t"><h3>Mechas premium</h3><p>Luzes em tom chocolate, com reconstrução no dia do procedimento, segundo uma cliente.</p><a data-btn href="#" data-i="Mechas premium">Marcar mechas</a></div></div>
+  <div class="cel" data-entra="foto"><div class="pic"><img src="img/cabelo2.jpg" alt="Ondas longas com mechas claras" loading="lazy" width="900" height="650"></div><div class="t"><h3>Morena iluminada</h3><p>Mechas claras sobre base castanha, como no cabelo da foto.</p><a data-btn href="#" data-i="Morena iluminada">Marcar iluminada</a></div></div>
+  <div class="cel" data-entra="foto"><div class="pic"><img src="img/lavatorios.jpg" alt="Lavatórios brancos em fila" loading="lazy" width="900" height="520"></div><div class="t"><h3>Reconstrução</h3><p>Cuidado com o fio, feito depois da química e entre uma visita e outra.</p><a data-btn href="#" data-i="Reconstrução">Marcar reconstrução</a></div></div>
+  <div class="cel" data-entra="foto"><div class="pic"><img src="img/lavatorio2.jpg" alt="Lavatório de cerâmica branca com apoio de cabeça preto" loading="lazy" width="660" height="520"></div><div class="t"><h3>Matização</h3><p>Para acertar o tom do cabelo depois das mechas.</p><a data-btn href="#" data-i="Matização">Marcar matização</a></div></div>
+  <div class="cel" data-entra="foto"><div class="pic"><img src="img/poltronas.jpg" alt="Poltronas cinza na sala de espera" loading="lazy" width="960" height="640"></div><div class="t"><h3>Avaliação inicial</h3><p>Uma conversa antes de começar para alinhar o que dá para fazer no seu cabelo.</p><a data-btn href="#" data-i="Avaliação inicial">Marcar avaliação</a></div></div>
+ </div>
+</section>
+
+<section class="w salao" id="salao">
+ <span class="rot">O salão</span>
+ <h2 data-entra="sobe">Tijolo, concreto e muita planta</h2>
+ <p class="l">No segundo andar, a sala de espera tem estante de ferro preta cheia de vasos e poltronas claras. Lá dentro, bancadas de madeira, espelhos e janelas grandes para a luz do dia.</p>
+ <div class="duo">
+  <figure data-entra="foto"><div class="pic"><img src="img/estante.jpg" alt="Sala de espera com estante de ferro preta cheia de plantas e quadro de mulher de cabelo black" loading="lazy" width="960" height="1200"></div><figcaption>A sala de espera.</figcaption></figure>
+  <figure data-entra="foto"><div class="pic"><img src="img/entrada.jpg" alt="Entrada com paisagismo tropical e parede de tijolo aparente" loading="lazy" width="1000" height="1000" style="object-position:30% 50%"></div><figcaption>A entrada, com tijolo aparente e jardim.</figcaption></figure>
+ </div>
+</section>
+
+<section class="w frase"><p data-palavras>Cuidado com o cabelo começa na conversa, passa pelo café e termina no espelho.</p></section>
+
+<section class="w gal" id="galeria">
+ <span class="rot">Galeria</span>
+ <h2 data-entra="sobe">Por dentro e por fora</h2>
+ <div class="mos">
+  <div class="g" data-entra="foto"><div class="pic"><img src="img/terraco.jpg" alt="Lateral do prédio com terraço e marcas de produtos na parede" loading="lazy" width="1200" height="900"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/caneca.jpg" alt="Caneca com a logo NS, docinho e flores em bandeja de madeira" loading="lazy" width="900" height="900" style="object-position:70% 50%"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/bancada.jpg" alt="Bancada de madeira com lousa Pausa para o café e prateleiras de produtos" loading="lazy" width="900" height="900" style="object-position:25% 50%"></div></div>
+  <div class="g" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão amplo visto do fundo, com janelas e parede verde" loading="lazy" width="1200" height="900" style="object-position:60% 40%"></div></div>
+ </div>
+</section>
+
+<section class="w dep" id="depoimentos">
+ <span class="rot">Depoimentos</span>
+ <h2 data-entra="sobe">Quem deu 5 estrelas</h2>
+ <blockquote><p>“Super recomendo a equipe NS Concept, desde o primeiro atendimento pelo whatsapp até o dia dos procedimentos.”</p><cite>Cinthia N., no Google</cite></blockquote>
+ <blockquote><p>“O salão é impecável em todos os aspectos: ambiente agradável, muito limpo, organizado e com excelente estrutura.”</p><cite>Monique, no Google</cite></blockquote>
+ <blockquote><p>“Tive que dar 5 estrelas pelo salão e excepcionalmente pelo Tony, um ótimo profissional, me sinto confortável dele cuidando do meu cabelo e pela calmaria, adorei o corte que ele fez!”</p><cite>Lu Y., no Google</cite></blockquote>
+</section>
+
+<section class="w ped" id="horario">
+ <span class="rot">Marque pelo WhatsApp</span>
+ <h2 data-entra="sobe">Monte o seu horário</h2>
+ <form data-pedido="5519993514120" data-oi="Oi, NS Concept Hair! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais horários vocês têm e qual o valor?">
+  <fieldset><legend>O que você quer fazer?</legend>
+   <label><input type="checkbox" value="corte">Corte</label>
+   <label><input type="checkbox" value="mechas premium">Mechas premium</label>
+   <label><input type="checkbox" value="morena iluminada">Morena iluminada</label>
+   <label><input type="checkbox" value="reconstrução">Reconstrução</label>
+   <label><input type="checkbox" value="matização">Matização</label>
+   <label><input type="checkbox" value="avaliação inicial">Avaliação inicial</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Dia preferido, cor atual do cabelo">
+  <p data-msg aria-live="polite">Oi, NS Concept Hair! Vim pelo site e quero marcar um horário.</p>
+  <a data-btn data-envia class="btn cheio" href="https://wa.me/5519993514120" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</section>
+
+<section class="w duv" id="duvidas">
+ <span class="rot">Dúvidas</span>
+ <h2 data-entra="sobe">Antes de marcar</h2>
+ <div style="margin-top:30px">
+  <details><summary>Como marco um horário?</summary><p>Escolha os serviços no formulário acima e envie a mensagem pronta pelo WhatsApp. A equipe responde com os horários.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores não estão no site. Pergunte no WhatsApp.</p></details>
+  <details><summary>Quais os dias e horários?</summary><p>Terça a sexta, das 8h às 19h. Sábado, das 8h às 18h. Fechado domingo e segunda.</p></details>
+  <details><summary>Onde fica?</summary><p>Rua Miguel Fernandes García Filho, 418, 2º andar, Jardim Maison Du Parc, Indaiatuba.</p></details>
+  <details><summary>Posso levar uma foto do que quero?</summary><p>Pode mandar no WhatsApp. Pergunte à equipe o que dá para fazer no seu cabelo.</p></details>
+ </div>
+</section>
+
+<section class="w hor">
+ <span class="rot">Horário e endereço</span>
+ <h2 data-entra="sobe">Venha nos visitar</h2>
+ <dl><dt>Segunda</dt><dd>Fechado</dd><dt>Terça a sexta</dt><dd>8h às 19h</dd><dt>Sábado</dt><dd>8h às 18h</dd><dt>Domingo</dt><dd>Fechado</dd></dl>
+ <address>R. Miguel Fernandes García Filho, 418, 2º andar<br>Jardim Maison Du Parc, Indaiatuba, SP<br>CEP 13331-014</address>
+ <a data-btn class="btn" href="https://wa.me/5519993514120" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+<footer>NS Concept Hair · Indaiatuba, SP · @nsconcepthair</footer>
+<a data-btn class="btn fixo" href="#horario">Marcar meu horário</a>
+<script src="kit.js" defer></script>
+<script>
+const n="5519993514120";
+document.querySelectorAll('[data-i]').forEach(a=>{a.href="https://wa.me/"+n+"?text="+encodeURIComponent("Oi, NS Concept Hair! Vim pelo site e quero marcar: "+a.dataset.i+". Quais horários vocês têm e qual o valor?");a.target="_blank";a.rel="noopener"});
+const f=document.querySelector('.fixo');addEventListener('scroll',()=>f.classList.toggle('v',scrollY>innerHeight*.8),{passive:true});
+</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
